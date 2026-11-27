@@ -1,0 +1,26 @@
+{
+  // Toutes les règles sont actives, sauf les exceptions ci-dessous.
+  "default": true,
+
+  // Longueur des lignes : désactivée pour conserver les commandes non coupées.
+  "MD013": false,
+
+  // HTML intégré : seuls ces éléments sont permis dans la documentation.
+  "MD033": {
+    "allowed_elements": ["details", "summary", "kbd", "br"]
+  },
+
+  // La liste de liens génériques du cours est française.
+  "MD059": {
+    "prohibited_texts": ["cliquez ici", "ici", "lien", "en savoir plus", "plus"]
+  },
+
+  // Les tableaux suivent la convention du cours sans alignement des colonnes.
+  "MD060": false,
+
+  // Le nom de page GitHub Wiki sert de titre.
+  "MD041": false,
+
+  // La barre latérale regroupe les pages avec des libellés gras.
+  "MD036": false
+}
