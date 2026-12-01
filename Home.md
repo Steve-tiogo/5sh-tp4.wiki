@@ -14,6 +14,6 @@ Le [glossaire](Glossaire) définit les premiers termes techniques; le [diagramme
 
 ## Ce que couvre l'essai
 
-Le laboratoire fictif possède les collections `equipment`, `lab_users` et `loans`. Deux comptes de démonstration vérifient qu'un emprunteur ne consulte que son propre prêt. Le [blogue](https://Steve-tiogo.github.io/5sh-tp4/) raconte l'essai et la [page du dépôt](https://github.com/Steve-tiogo/5sh-tp4) explique comment démarrer le projet.
+Le laboratoire possède les collections `equipment`, `lab_users` et `loans`. Deux comptes de démonstration vérifient qu'un emprunteur ne consulte que son propre prêt. Le [blogue](https://Steve-tiogo.github.io/5sh-tp4/) raconte l'essai et la [page du dépôt](https://github.com/Steve-tiogo/5sh-tp4) explique comment démarrer le projet.
 
 Les tests sont limités à une instance locale et à des enregistrements synthétiques. Ils ne constituent ni un audit de sécurité ni une validation de production. Les mots de passe et les données locales ne sont pas publiés.
